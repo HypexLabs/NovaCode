@@ -1,0 +1,5 @@
+{
+  "name": "NovaCode Mobile Editor",
+  "description": "A powerful, mobile-first code editor with Git support, terminal, and syntax highlighting.",
+  "requestFramePermissions": []
+}
